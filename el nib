@@ -1,0 +1,240 @@
+Build a complete professional smartphone discovery application called "PhoneVerse AI".
+
+The goal:
+Create the world's most advanced smartphone database app where users can search any phone model, view complete specifications, compare devices, and discover the best phones.
+
+Technology Stack:
+
+Frontend:
+- Flutter (latest stable version)
+- Dart
+- Material 3 Design
+- Smooth animations
+- Responsive UI for Android, iOS, tablets
+
+Backend:
+- Firebase Authentication
+- Firebase Firestore database
+- Firebase Storage for phone images
+- Firebase Cloud Functions
+- Firebase Analytics
+
+AI Features:
+- AI smart search assistant.
+- User can type:
+  "Best phone under $500"
+  "Best camera phone"
+  "Gaming phone"
+  "Phone with biggest battery"
+- AI recommends phones based on specifications and prices.
+
+Database:
+
+Create a complete smartphone database system.
+
+Brands:
+Apple
+Samsung
+Xiaomi
+Redmi
+POCO
+Oppo
+Vivo
+Realme
+Huawei
+Honor
+OnePlus
+Google Pixel
+Motorola
+Nokia
+Sony
+Asus
+Nothing
+Infinix
+Tecno
+Lenovo
+ZTE
+and every smartphone brand worldwide.
+
+Each phone must have:
+
+Basic Information:
+- Phone name
+- Brand
+- Model number
+- Release date
+- Status (Available / Discontinued)
+
+Images:
+- High quality phone images
+- Multiple angles
+- Animated image viewer
+- 3D style rotation effect
+
+Specifications:
+
+Display:
+- Size
+- Resolution
+- Technology
+- Refresh rate
+- Brightness
+- Protection
+
+Performance:
+- Processor
+- CPU cores
+- GPU
+- RAM
+- Storage
+- Benchmark scores
+
+Camera:
+- Main camera
+- Ultra wide camera
+- Telephoto camera
+- Macro camera
+- Front camera
+- Video quality
+- Camera features
+
+Battery:
+- Capacity
+- Charging speed
+- Wireless charging
+- Battery life estimate
+
+Software:
+- Operating system
+- Android/iOS version
+- Update policy
+
+Connectivity:
+- 5G
+- WiFi
+- Bluetooth
+- NFC
+- GPS
+
+Design:
+- Dimensions
+- Weight
+- Materials
+- Colors
+- Water resistance
+
+Price:
+- New price
+- Used price
+- Price history
+- Currency converter:
+USD
+EUR
+MAD
+GBP
+
+Main App Screens:
+
+1. Splash Screen:
+- Premium animation logo.
+
+2. Home Screen:
+- Beautiful futuristic design.
+- Trending phones.
+- Latest releases.
+- Most searched phones.
+- Best rated phones.
+- Brand categories.
+
+3. Search Screen:
+- Instant search.
+- AI suggestions.
+- Voice search.
+- Search by:
+  brand
+  price
+  RAM
+  camera
+  battery
+  processor
+
+4. Phone Details Screen:
+- Animated phone image.
+- Complete specifications.
+- Price.
+- Reviews.
+- Similar phones.
+- Buy links.
+
+5. Compare Screen:
+- Compare 2, 3 or 4 phones.
+- Show differences.
+- Highlight winner.
+
+6. Favorites:
+- Save phones.
+- User account synchronization.
+
+7. User Profile:
+- Login/Register.
+- History.
+- Favorite devices.
+
+Advanced UI:
+
+- Glassmorphism design.
+- Dark mode.
+- Light mode.
+- Premium animations.
+- Smooth page transitions.
+- Skeleton loading.
+- Modern cards.
+- Beautiful gradients.
+
+Admin Dashboard:
+
+Create a complete web admin panel:
+
+Features:
+- Add new phone.
+- Upload images.
+- Edit specifications.
+- Update prices.
+- Manage brands.
+- Manage users.
+- Analytics dashboard.
+
+Database Structure:
+
+Create:
+- Users collection
+- Phones collection
+- Brands collection
+- Reviews collection
+- Prices collection
+- Favorites collection
+
+Performance:
+
+- Fast loading.
+- Image optimization.
+- Cache system.
+- Offline support.
+- Clean architecture.
+- Error handling.
+- Secure Firebase rules.
+
+Generate:
+
+1. Complete Flutter project.
+2. All source code.
+3. Firebase configuration.
+4. Database schema.
+5. Admin dashboard.
+6. API integration.
+7. AI search system.
+8. Beautiful UI components.
+9. Deployment instructions.
+10. Production-ready application.
+
+The final result must look like a premium application created by a professional software company, not a beginner project.
